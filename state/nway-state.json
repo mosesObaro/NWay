@@ -1,6 +1,146 @@
 {
   "notified": [
     {
+      "fixture_id": 22951,
+      "market_key": "HT_DOUBLE_CHANCE_X2",
+      "probability_sent": 0.856204,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22956,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.979788,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22965,
+      "market_key": "HT_DOUBLE_CHANCE_X2",
+      "probability_sent": 0.907108,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22966,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.901609,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22969,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.975045,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22969,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.922942,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22972,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.919807,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22974,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.989742,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22974,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.940259,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22976,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.977489,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22976,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.917403,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22981,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.879814,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22981,
+      "market_key": "HT_DOUBLE_CHANCE_1X",
+      "probability_sent": 0.843603,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22990,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.896453,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22991,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.871066,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22994,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.981307,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 22994,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.86907,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 23001,
+      "market_key": "CARDS_UNDER_5_5",
+      "probability_sent": 0.874258,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 23001,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.924775,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
+      "fixture_id": 23006,
+      "market_key": "HT_DOUBLE_CHANCE_X2",
+      "probability_sent": 0.87205,
+      "selection": "YES",
+      "sent_at": "2026-11-28T14:13:27Z"
+    },
+    {
       "fixture_id": 22461,
       "market_key": "HOME_TO_SCORE",
       "probability_sent": 0.954453,
@@ -1991,6 +2131,14 @@
   ],
   "recent_batches": [
     {
+      "actual_send_time": "2026-11-28T14:13:27Z",
+      "batch_id": 76,
+      "created_at": "2026-11-28T14:13:27Z",
+      "recommendation_count": 20,
+      "skip_reason": null,
+      "status": "SENT"
+    },
+    {
       "actual_send_time": null,
       "batch_id": 75,
       "created_at": "2026-11-27T23:29:03Z",
@@ -2141,24 +2289,16 @@
       "recommendation_count": 154,
       "skip_reason": "COOLDOWN_ACTIVE",
       "status": "SKIPPED"
-    },
-    {
-      "actual_send_time": null,
-      "batch_id": 56,
-      "created_at": "2026-11-07T17:45:37Z",
-      "recommendation_count": 205,
-      "skip_reason": "COOLDOWN_ACTIVE",
-      "status": "SKIPPED"
     }
   ],
   "schedule": {
-    "code": "SEND_WINDOW_APPROACHING",
-    "fixtures_in_window": 59,
-    "next_kickoff": "2026-11-28T13:00:00Z",
-    "next_run_at": "2026-11-28T12:10:00Z",
-    "reason": "59 fixtures in the next 72h; send window opens 2026-11-28T12:30:00Z",
-    "sleep_hours": 12.682
+    "code": "IN_SEND_WINDOW",
+    "fixtures_in_window": 57,
+    "next_kickoff": "2026-11-28T14:30:00Z",
+    "next_run_at": "2026-11-28T14:43:27Z",
+    "reason": "57 fixtures in window; inside the send window now",
+    "sleep_hours": 0.5
   },
-  "updated_at": "2026-11-27T23:29:03Z",
+  "updated_at": "2026-11-28T14:13:27Z",
   "version": 1
 }
