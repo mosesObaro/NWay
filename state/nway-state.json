@@ -2412,6 +2412,14 @@
   "recent_batches": [
     {
       "actual_send_time": null,
+      "batch_id": 98,
+      "created_at": "2026-12-13T01:38:22Z",
+      "recommendation_count": 178,
+      "skip_reason": "WAITING_FOR_SEND_WINDOW",
+      "status": "SKIPPED"
+    },
+    {
+      "actual_send_time": null,
       "batch_id": 97,
       "created_at": "2026-12-12T09:30:19Z",
       "recommendation_count": 348,
@@ -2561,24 +2569,16 @@
       "recommendation_count": 26,
       "skip_reason": "WAITING_FOR_SEND_WINDOW",
       "status": "SKIPPED"
-    },
-    {
-      "actual_send_time": null,
-      "batch_id": 78,
-      "created_at": "2026-11-29T11:51:35Z",
-      "recommendation_count": 113,
-      "skip_reason": "WAITING_FOR_SEND_WINDOW",
-      "status": "SKIPPED"
     }
   ],
   "schedule": {
     "code": "SEND_WINDOW_APPROACHING",
-    "fixtures_in_window": 60,
-    "next_kickoff": "2026-12-12T13:00:00Z",
-    "next_run_at": "2026-12-12T12:10:00Z",
-    "reason": "60 fixtures in the next 72h; send window opens 2026-12-12T12:30:00Z",
-    "sleep_hours": 2.661
+    "fixtures_in_window": 33,
+    "next_kickoff": "2026-12-13T11:15:00Z",
+    "next_run_at": "2026-12-13T10:25:00Z",
+    "reason": "33 fixtures in the next 72h; send window opens 2026-12-13T10:45:00Z",
+    "sleep_hours": 8.777
   },
-  "updated_at": "2026-12-12T09:30:19Z",
+  "updated_at": "2026-12-13T01:38:22Z",
   "version": 1
 }
