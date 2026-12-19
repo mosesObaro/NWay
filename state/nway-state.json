@@ -1,6 +1,146 @@
 {
   "notified": [
     {
+      "fixture_id": 23175,
+      "market_key": "CARDS_UNDER_5_5",
+      "probability_sent": 0.875555,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23175,
+      "market_key": "OVER_1_5",
+      "probability_sent": 0.837247,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23178,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.919965,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23179,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.965186,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23179,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.919864,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23182,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.978033,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23182,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.908525,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23184,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.916212,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23188,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.978033,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23191,
+      "market_key": "AWAY_TO_SCORE",
+      "probability_sent": 0.857143,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23208,
+      "market_key": "CARDS_UNDER_5_5",
+      "probability_sent": 0.930961,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23209,
+      "market_key": "AWAY_TO_SCORE",
+      "probability_sent": 0.857143,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23211,
+      "market_key": "CARDS_UNDER_5_5",
+      "probability_sent": 0.921172,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23211,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.875159,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23214,
+      "market_key": "CARDS_UNDER_5_5",
+      "probability_sent": 0.91095,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23214,
+      "market_key": "HOME_TO_SCORE",
+      "probability_sent": 0.905892,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23215,
+      "market_key": "CARDS_UNDER_5_5",
+      "probability_sent": 0.882886,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23216,
+      "market_key": "AH_HOME_PLUS_1_5",
+      "probability_sent": 0.978033,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23216,
+      "market_key": "CORNERS_AH_HOME_PLUS_1_5",
+      "probability_sent": 0.979282,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
+      "fixture_id": 23221,
+      "market_key": "AH_AWAY_PLUS_1_5",
+      "probability_sent": 0.935429,
+      "selection": "YES",
+      "sent_at": "2026-12-19T14:44:27Z"
+    },
+    {
       "fixture_id": 23115,
       "market_key": "AH_HOME_PLUS_1_5",
       "probability_sent": 0.977233,
@@ -2551,6 +2691,14 @@
   ],
   "recent_batches": [
     {
+      "actual_send_time": "2026-12-19T14:44:27Z",
+      "batch_id": 106,
+      "created_at": "2026-12-19T14:44:27Z",
+      "recommendation_count": 20,
+      "skip_reason": null,
+      "status": "SENT"
+    },
+    {
       "actual_send_time": null,
       "batch_id": 105,
       "created_at": "2026-12-18T23:36:55Z",
@@ -2701,24 +2849,16 @@
       "recommendation_count": 20,
       "skip_reason": null,
       "status": "SENT"
-    },
-    {
-      "actual_send_time": null,
-      "batch_id": 86,
-      "created_at": "2026-12-05T01:52:13Z",
-      "recommendation_count": 281,
-      "skip_reason": "COOLDOWN_ACTIVE",
-      "status": "SKIPPED"
     }
   ],
   "schedule": {
-    "code": "SEND_WINDOW_APPROACHING",
-    "fixtures_in_window": 51,
-    "next_kickoff": "2026-12-19T12:30:00Z",
-    "next_run_at": "2026-12-19T11:40:00Z",
-    "reason": "51 fixtures in the next 72h; send window opens 2026-12-19T12:00:00Z",
-    "sleep_hours": 12.051
+    "code": "IN_SEND_WINDOW",
+    "fixtures_in_window": 44,
+    "next_kickoff": "2026-12-19T15:00:00Z",
+    "next_run_at": "2026-12-19T15:14:28Z",
+    "reason": "44 fixtures in window; inside the send window now",
+    "sleep_hours": 0.5
   },
-  "updated_at": "2026-12-18T23:36:55Z",
+  "updated_at": "2026-12-19T14:44:28Z",
   "version": 1
 }
