@@ -2832,6 +2832,14 @@
   "recent_batches": [
     {
       "actual_send_time": null,
+      "batch_id": 133,
+      "created_at": "2027-01-01T00:05:50Z",
+      "recommendation_count": 114,
+      "skip_reason": "WAITING_FOR_SEND_WINDOW",
+      "status": "SKIPPED"
+    },
+    {
+      "actual_send_time": null,
       "batch_id": 132,
       "created_at": "2026-12-30T22:35:14Z",
       "recommendation_count": 6,
@@ -2981,24 +2989,16 @@
       "recommendation_count": 22,
       "skip_reason": "INSUFFICIENT_NEW_COVERAGE",
       "status": "SKIPPED"
-    },
-    {
-      "actual_send_time": null,
-      "batch_id": 113,
-      "created_at": "2026-12-21T07:10:43Z",
-      "recommendation_count": 22,
-      "skip_reason": "INSUFFICIENT_NEW_COVERAGE",
-      "status": "SKIPPED"
     }
   ],
   "schedule": {
     "code": "SEND_WINDOW_APPROACHING",
-    "fixtures_in_window": 23,
+    "fixtures_in_window": 41,
     "next_kickoff": "2027-01-01T20:00:00Z",
-    "next_run_at": "2026-12-31T22:35:14Z",
-    "reason": "23 fixtures in the next 72h; send window opens 2027-01-01T19:30:00Z",
-    "sleep_hours": 24.0
+    "next_run_at": "2027-01-01T19:10:00Z",
+    "reason": "41 fixtures in the next 72h; send window opens 2027-01-01T19:30:00Z",
+    "sleep_hours": 19.069
   },
-  "updated_at": "2026-12-30T22:35:14Z",
+  "updated_at": "2027-01-01T00:05:50Z",
   "version": 1
 }
